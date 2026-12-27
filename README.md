@@ -73,4 +73,4 @@ log files or captures, because they contain real network activity.
 
 ## Credits
 
-Original project: Fardeen Desai. Version 2 was developed with AI assistance (Claude).
+Original project: Fardeen Desai,Rian Pardal and Veer Kheni
